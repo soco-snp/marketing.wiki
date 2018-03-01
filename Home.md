@@ -12,3 +12,6 @@ https://pitchbook.com/profiles/company/90776-98
 
 F6S: Social coin's first product Citibeats
 https://www.f6s.com/thesocialcoin
+
+Innovative Crypto Currency For Social Sending
+https://socialsend.io/
