@@ -1,17 +1,13 @@
-ICO - Social (SCL) - Decentralised Social Network
-https://sociall.io/
+ICO Databse https://cryptoslate.com/ico-database/
 
-ICO Analysis - Nexus
-https://hacked.com/ico-analysis-social-nexus/
+ICO - Social (SCL) - Decentralised Social Network https://sociall.io/
 
-Global Social Chian
-https://gsc.social/
+ICO Analysis - Nexus https://hacked.com/ico-analysis-social-nexus/
 
-PitchBook Social Coin
-https://pitchbook.com/profiles/company/90776-98
+Global Social Chian https://gsc.social/
 
-F6S: Social coin's first product Citibeats
-https://www.f6s.com/thesocialcoin
+PitchBook Social Coin https://pitchbook.com/profiles/company/90776-98
 
-Innovative Crypto Currency For Social Sending
-https://socialsend.io/
+F6S: Social coin's first product Citibeats https://www.f6s.com/thesocialcoin
+
+Innovative Crypto Currency For Social Sending https://socialsend.io/
